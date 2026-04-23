@@ -1,0 +1,4 @@
+age=19
+age_group="child"
+if age > 18:
+ 
